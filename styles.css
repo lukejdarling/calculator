@@ -1,0 +1,66 @@
+
+/* Box sizing rules */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+
+:root{
+    --main-button-color: #edede9;
+    --main-button-hover: #d5bdaf;
+}
+
+
+body{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    font-family: "Roboto", serif;
+}
+
+h1{
+    font-weight: 300;
+}
+
+button{
+    width: 50px;
+    height: 50px;
+    background-color: var(--main-button-color);
+    border: 1px solid black;
+    border-radius: 5px;
+    margin: 2px;
+}
+
+button:hover{
+    background-color: var(--main-button-hover);
+    cursor: pointer;
+}
+
+.screen{
+    width: 156px;
+    height: 50px;
+    background-color: var(--main-button-color);
+    border: 1px solid black;
+    border-radius: 5px;
+    margin: 2px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-end;
+}
+
+.currentNumber{
+    font-size: x-large;
+}
+
+.button-row{
+    display: flex;
+    flex-direction: row;
+}
